@@ -1,4 +1,4 @@
-### Intro
+# Cartridge Setup
 In this guide we'll be creating an example cartridge named ```MyCartridge```. Any instance of this phrase in code or filenames should obviously be replaced by the name of the actual cartridge you are implementing.
 
 ### Setup Directories
@@ -36,8 +36,8 @@ namespace RFL
 
 This file must not include any platform specific types, functions etc, as it will be use by you C++ code, which will not have access to any platform specific functionality. This is simply the shared interface that you will want to use in your game code.
 
-### iOS Implementation
-Begin by adding `mycartridge.mm` to the `Cartridges/MyCartridge/ios` path. Now we can start adding the iOS implementation of our cartridge.
+# iOS Implementation
+Begin by adding `mycartridge.mm` to the `Cartridges/MyCartridge/ios` path, and we can start adding the iOS implementation of our cartridge.
 
 First lets call the Cartridge base constructor in order to initialize the cartridge. You can do any other custom initialization your cartridge requires in the constructor.
 ```
