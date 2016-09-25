@@ -49,7 +49,7 @@ RFL::MyCartridge::MyCartridge(std::string cartridgeId) : RFL::Cartridge(cartridg
 You may have noticed that we are passing an instance of ```IOSCartridgeInstance``` to the Cartridge constructor and wondering what its for.
 ```IOSCartridgeInstance``` is a basically a wrapper around our Objective-C implementation class, and allows our Objective-C++ Cartridge implementation to access an Objective-C class instance and vice versa. This is almost always useful since it allows our Cartridge to access Objective-C code, and our Objective-C code to callback to our Objective-C++ Cartridge implementation.
 
-If your Cartridge doesn't require any state, and you simple want to implement some stateless methods, you can just call ```RFL::Cartridge(cartridgeId)``` and leave the 2nd parameter out. 
+If your Cartridge doesn't require any state, and you simply want to implement some stateless methods, you can just call ```RFL::Cartridge(cartridgeId)``` and leave the 2nd parameter out. 
 
 ### Objective-C Code
 Since we decided to implement our in an Objective-C class (```MyCartridgeiOS```), we can now create it as we like. You can throw it right in the ```mycartridge.mm``` file, or add separate .h and .m files for it, up to you.
