@@ -1,5 +1,5 @@
 ### Intro
-In this guide we'll be creating an example cartridge named "MyCartridge" any instance of this phrase in code or filenames should obviously be replaced by the name of the actual cartridge you are implementing.
+In this guide we'll be creating an example cartridge named ```MyCartridge```. Any instance of this phrase in code or filenames should obviously be replaced by the name of the actual cartridge you are implementing.
 
 ### Setup Directories
 Before you begin implementing the cartridge details, you must setup setup the directory structure. Inside the RapidFire/Cartridges directory, you must create a sub directory for the new cartridges like so:
