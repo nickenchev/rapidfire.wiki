@@ -12,7 +12,7 @@ Before you begin implementing the cartridge details, you must setup setup the di
 ```
 
 ### Cartridge Public Interface
-Start by creating the declaration for the Cartridge class' public interface. Add a file called mycartrodge.h
+Start by creating the declaration for the Cartridge class' public interface. Add a file called mycartridge.h
 
 ```
 #ifndef MYCARTRIDGE_H
