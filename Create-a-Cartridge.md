@@ -78,4 +78,4 @@ void RFL::MyCartridge::somethingUseful()
 }
 ```
 
-If you did not decide to use an ```IOSCartridgeInstance``` then you can simply write any valid Objective-C++ code in the ```void RFL::MyCartridge::somethingUseful()``` definition. If you need more help with bridging C++ and Objective-C, such ass passing variables, lambdas, or whatever, there are plenty of guides and tutorials available with a simple Google search.
+If you did not decide to use an ```IOSCartridgeInstance``` then you can simply write any valid Objective-C++ code in the ```void RFL::MyCartridge::somethingUseful()``` definition. If you need more help with bridging C++ and Objective-C, such ass passing data, lambdas, or whatever, there are plenty of guides and tutorials available with a simple Google search.
