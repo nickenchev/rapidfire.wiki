@@ -81,7 +81,9 @@ void RFL::MyCartridge::somethingUseful()
 If you did not decide to use an ```IOSCartridgeInstance``` then you can simply write any valid Objective-C++ code in the ```void RFL::MyCartridge::somethingUseful()``` definition. If you need more help with bridging C++ and Objective-C, such ass passing data, lambdas, or whatever, there are plenty of guides and tutorials available with a simple Google search.
 
 # Android Implementation
-Add the MyCartridge class to the com.ensoft.rapidfire.cartridges package, this class must extend the Cartridge class. You will need to you constructor and call the base constructor with the provided arguments. You must also implement the initialize() method so that RapidFire can initialize the cartridge at the appropriate time. Optionally, your cartridge can subscribe to receive app events from the Android system, this is done by providing an AppEventHandler instance, such as the anonymous type example below:
+1. Add the MyCartridge class to the com.ensoft.rapidfire.cartridges package, this class must extend the ```Cartridge``` class.
+
+2. You will need to add your MyCartridge constructor and call the base constructor with the provided arguments. You must also implement the initialize() method so that RapidFire can initialize the cartridge at the appropriate time. Optionally, your cartridge can subscribe to receive app events from the Android system, this is done by providing an AppEventHandler instance, such as the anonymous type example below:
 ```
 public MyCartridge(String id, long nativePtr)
 {
