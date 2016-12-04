@@ -81,42 +81,34 @@ void RFL::MyCartridge::somethingUseful()
 If you did not decide to use an ```IOSCartridgeInstance``` then you can simply write any valid Objective-C++ code in the ```void RFL::MyCartridge::somethingUseful()``` definition. If you need more help with bridging C++ and Objective-C, such ass passing data, lambdas, or whatever, there are plenty of guides and tutorials available with a simple Google search.
 
 # Android Implementation
-Add the Cartridge contractor, and be sure to call the base constructor:
+Add the MyCartridge class to the com.ensoft.rapidfire.cartridges package, this class must extend the Cartridge class. You will need to you constructor and call the base constructor with the provided arguments. You must also implement the initialize() method so that RapidFire can initialize the cartridge at the appropriate time. Optionally, your cartridge can subscribe to receive app events from the Android system, this is done by providing an AppEventHandler instance, such as the anonymous type example below:
 ```
-	public AdMob(String id, long nativePtr)
+public MyCartridge(String id, long nativePtr)
+{
+	super(id, nativePtr);
+	setAppEventHandler(new AppEventHandler()
 	{
-		super(id, nativePtr);
-		setAppEventHandler(new AppEventHandler() {
-			
-			@Override
-			public void onResume() {
-				// TODO Auto-generated method stub
-				
-			}
-			
-			@Override
-			public void onPause() {
-				// TODO Auto-generated method stub
-				
-			}
-			
-			@Override
-			public void onDestroy() {
-				// TODO Auto-generated method stub
-				
-			}
-			
-			@Override
-			public void initialize() {
-				// TODO Auto-generated method stub
-				
-			}
-		});
-	}
+		@Override
+		public void onResume()
+		{
+		}
+		
+		@Override
+		public void onPause()
+		{
+		}
+		
+		@Override
+		public void onDestroy()
+		{
+		}
+
+		@Override
+		public void onActivityResult(int requestCode, int resultCode, Intent data)
+		{
+		}
+	});
+}
 ```
-Add the MyCartridge class to the com.ensoft.rapidfire.cartridges package, this class must extend the Cartridge class.
-Implement the required Cartridge methods, the most important being the initialize() method. If your cartridge wants to be notified of app events such as onPause, onDestroy, etc, be sure to set an implementation of AppEventHandler in the MyCartridge constructor, for example:
 
-
-
-Add your somethingUseful()
+Now we can implement our ```somethingUseful()``` method.
